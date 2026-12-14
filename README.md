@@ -1,3 +1,3 @@
 # Iris_Pandas
-Learning Pandas throught iris.csv
+Learning Pandas throught iris.csv.
 
